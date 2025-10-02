@@ -1,0 +1,323 @@
+:root {
+    /* --- Light Mode (Default) --- */
+    --primary-color: #007BFF;
+    --secondary-color: #f8f9fa;
+    --text-color: #333;
+    --light-text-color: #f1f1f1;
+    --card-bg: #ffffff;
+    --shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+    /* --- Dark Mode --- */
+    --dark-bg: #121212;
+    --dark-card-bg: #1e1e1e;
+    --dark-text-color: #e0e0e0;
+    --dark-secondary-text: #a0a0a0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+}
+
+header {
+    background: var(--card-bg);
+    color: var(--text-color);
+    padding: 1rem 5%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+main {
+    padding-top: 80px; /* space for fixed header */
+}
+
+section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+#hero {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+#hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+#hero .tagline {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-top: 0.5rem;
+    color: #555;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: space-around;
+    text-align: left;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.skill-category {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    flex-basis: 30%;
+    min-width: 250px;
+}
+
+.skill-category h3 {
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+}
+
+.skill-category ul {
+    list-style: none;
+}
+
+.skill-category ul li {
+    margin-bottom: 0.5rem;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    text-align: left;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+#contact ul {
+    list-style: none;
+    margin-top: 1rem;
+    display: inline-block;
+    text-align: left;
+}
+
+#contact ul li {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+#contact a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #333;
+    color: var(--light-text-color);
+}
+
+/* Gaya untuk tombol Unduh CV */
+.btn-cv {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: var(--light-text-color);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-cv:hover {
+    background-color: #0056b3; /* Warna biru yang sedikit lebih gelap */
+    transform: translateY(-2px);
+}
+
+/* Gaya baru untuk bagian Kontak */
+#contact .contact-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.contact-item:hover {
+    background-color: #e9ecef;
+}
+
+.contact-item i {
+    font-size: 1.5rem;
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+/* --- DARK MODE STYLES --- */
+body.dark-mode {
+    background-color: var(--dark-bg);
+    color: var(--dark-text-color);
+}
+
+.dark-mode header,
+.dark-mode .skill-category,
+.dark-mode .card {
+    background-color: var(--dark-card-bg);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.dark-mode nav .logo,
+.dark-mode h2,
+.dark-mode .card h3 {
+    color: var(--primary-color);
+}
+
+.dark-mode nav ul li a {
+    color: var(--dark-text-color);
+}
+
+.dark-mode nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+.dark-mode #hero .tagline {
+    color: var(--dark-secondary-text);
+}
+
+.dark-mode .contact-item {
+    color: var(--dark-text-color);
+}
+
+.dark-mode .contact-item:hover {
+    background-color: #2c2c2c;
+}
+
+/* --- TOMBOL DARK MODE --- */
+.theme-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: var(--text-color);
+    padding: 0 5px;
+}
+
+.dark-mode .theme-toggle {
+    color: var(--dark-text-color);
+}
+
+/* --- Perbaikan Warna Teks Kartu di Dark Mode --- */
+
+/* Mengubah warna judul kartu (misal: "Belajar Dasar Manajemen Proyek") menjadi putih */
+.dark-mode .card-link h3 {
+    color: var(--light-text-color); 
+}
+
+/* Mengubah warna teks "Penyelenggara" dan "Tanggal" menjadi abu-abu terang */
+.dark-mode .card-link p {
+    color: var(--dark-secondary-text);
+}
+
+/* Mengubah warna "Lihat Sertifikat" menjadi biru muda yang lebih cerah di dark mode */
+.dark-mode .card-link .view-cert {
+    color: #8cb4ff; /* Warna biru muda yang kontrasnya bagus */
+}
+
+/* Menambahkan kembali efek hover pada judul di dark mode agar tetap interaktif */
+.dark-mode .card-link:hover h3 {
+    color: var(--primary-color);
+}
